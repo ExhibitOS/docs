@@ -10,7 +10,7 @@ spec/platform/manager/deployment의 공개 계약과 검증된 사용법을 설�
 
 1. 이 파일, README, 현재 task의 명세와 선행 작업 evidence를 읽는다. 운영 접근권한이 있으면 operations의 구현 roadmap 및 contracts/security/quality 기준도 확인한다.
 2. `git status --short`, remote와 현재 브랜치를 확인한다. 다른 작업자의 변경을 보존하고 `codex/<작업명>`에서 작업한다.
-3. 제품 task별 사용법을 보완하고 T11-04에서 공통 문서·community template을 검증한다.
+3. 현재 배정된 작업에 따라 제품 사용법을 보완하고 [README](README.md#구현-순서)의 공통 문서·community template 검증을 유지한다. T11-04는 과거 작업·증거 참조다.
 4. 계약 변경은 version·호환성·consumer 영향과 migration 방법을 기록한다. operations/state.json의 상태 변경은 총괄 담당자와 조정한다.
 
 ## 공개·보안 경계
