@@ -11,4 +11,4 @@
 
 취약점은 활성화된 GitHub private vulnerability reporting으로 보고합니다. 활성화 여부가 확인되지 않으면 조직 관리자에게 비공개 채널을 먼저 요청합니다. 아직 전용 보안 주소가 있다고 가정하지 않습니다. 취약한 token/작품/로그를 일반 Issue로 보내지 마세요.
 
-설명문·도표는 [CC-BY-4.0](../LICENSE), 실행 가능한 예제·코드/설정은 Apache-2.0이며 third-party 고지를 유지합니다. 번역은 [원문 추적](translation.md), 전시 template은 [독립 권리 검토](template-rights.md)를 따릅니다. 후원은 선택적 소유자 운영 결정이며 기여·self-host 이용을 유료 가입에 묶지 않습니다.
+프로젝트 소유 설명문·도표·실행 예제·코드/설정에는 [Apache-2.0](../LICENSE)을 적용하며 과거 CC-BY 및 third-party 고지를 유지합니다. 번역은 [원문 추적](translation.md), 전시 template은 [독립 권리 검토](template-rights.md)를 따릅니다. 후원은 선택적 소유자 운영 결정이며 기여·self-host 이용을 유료 가입에 묶지 않습니다.
