@@ -1,9 +1,11 @@
 ExhibitOS documentation licensing
 
-Project-owned prose, diagrams, executable examples and project-owned source,
-configuration, build and verification scripts in this revision are licensed
-under Apache-2.0. See LICENSES/Apache-2.0.txt. Preserve relevant copyright,
-attribution and upstream NOTICEs; indicate modified files as applicable.
+Before the first explicitly designated adopting release, project-owned prose
+and diagrams remain under CC-BY-4.0, and executable examples and project-owned
+source, configuration, build and verification scripts remain under Apache-2.0.
+Beginning with that designated release, eligible project-owned prose, diagrams,
+examples and source are to use Apache-2.0. See LICENSES/Apache-2.0.txt. Preserve
+relevant copyright, attribution and upstream NOTICEs; indicate modifications.
 
 Earlier released versions remain available under their original terms. Earlier
 CC-BY-4.0 attribution and license notices are retained for their historical
