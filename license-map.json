@@ -1,25 +1,20 @@
 {
   "format": 1,
-  "status": "applied-on-this-commit",
-  "default_rules": [
-    {
-      "scope": "Project-owned Markdown prose and diagrams, including README.md and AGENTS.md",
-      "license": "CC-BY-4.0",
-      "text": "LICENSES/CC-BY-4.0.txt"
-    },
-    {
-      "scope": "Executable fenced examples and project-owned source/config/build/verification scripts",
-      "license": "Apache-2.0",
-      "text": "LICENSES/Apache-2.0.txt",
-      "precedence": "Overrides surrounding prose license"
-    }
+  "status": "prospective-adopting-release-not-yet-designated",
+  "current_rules_until_adopting_release": [
+    {"scope": "Project-owned Markdown prose and diagrams", "license": "CC-BY-4.0", "text": "LICENSES/CC-BY-4.0.txt"},
+    {"scope": "Executable fenced examples and project-owned source/config/build/verification scripts", "license": "Apache-2.0", "text": "LICENSES/Apache-2.0.txt", "precedence": "Overrides surrounding prose license"}
+  ],
+  "prospective_rules_for_designated_release": [
+    {"scope": "Eligible project-owned prose, diagrams, executable examples, source, configuration, build and verification scripts", "license": "Apache-2.0", "text": "LICENSES/Apache-2.0.txt"}
   ],
   "exceptions": [
-    "Third-party works and quotations retain their own terms",
+    "Third-party works, media and quotations retain their own terms",
     "Explicit per-file notice takes precedence",
+    "Earlier released versions and historical CC-BY attribution retain their original terms",
     "LICENSES legal texts remain unmodified"
   ],
-  "attribution": {
+  "historical_attribution": {
     "creator": "ExhibitOS contributors",
     "source": "Original document URL",
     "license": "https://creativecommons.org/licenses/by/4.0/",
